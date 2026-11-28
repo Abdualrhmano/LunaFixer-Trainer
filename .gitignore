@@ -1,0 +1,36 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+env.
+.env.vault
+.env.vault.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Runtime data, logs, databases and ML artifacts
+data/
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+models/
+checkpoints/
+outputs/
+mlruns/
+artifacts/
+spark-warehouse/
+
+# Native build artifacts
+build/
+dist/
+*.so
+*.dll
+*.dylib
